@@ -1,0 +1,11 @@
+
+html, body {
+  min-height: 100vh;
+  margin: 0;
+}
+body {
+  overflow: hidden;
+  background-image: url('https://i9.glitter-graphics.org/pub/2415/2415589hlweltyfc7.gif');
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
