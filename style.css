@@ -221,6 +221,51 @@ body {
   background-size: 100% auto, cover;
   border-radius: 0 0 3px 0;
 }
+.bubbler {
+font-size:1.25em;
+font-family:arial;
+}
+
+.bubbler mark { 
+animation: bubble 2s infinite;
+animation-timing-function: ease-in-out;
+background: none;
+color:black;
+}
+
+.bubbler mark:nth-child(1) { animation-delay:0s; display:inline-block;}
+.bubbler mark:nth-child(2) { animation-delay:0.8s; display:inline-block;}
+.bubbler mark:nth-child(3) { animation-delay:1.6s; display:inline-block; }
+.bubbler mark:nth-child(4) { animation-delay:2.4s; display:inline-block;}
+.bubbler mark:nth-child(5) { animation-delay:3.2s; display:inline-block;}
+.bubbler mark:nth-child(6) { animation-delay:4s; display:inline-block;}
+.bubbler mark:nth-child(7) { animation-delay:4.8s; display:inline-block;}
+.bubbler mark:nth-child(8) { animation-delay:5.6s; display:inline-block;}
+.bubbler mark:nth-child(9) { animation-delay:6.4s; display:inline-block;}
+.bubbler mark:nth-child(10) { animation-delay:7.2s; display:inline-block;}
+.bubbler mark:nth-child(11) { animation-delay:8s; display:inline-block;}
+.bubbler mark:nth-child(12) { animation-delay:8.8s; display:inline-block;}
+.bubbler mark:nth-child(13) { animation-delay:9.6s; display:inline-block;}
+.bubbler mark:nth-child(14) { animation-delay:10.4s; display:inline-block;}
+.bubbler mark:nth-child(15) { animation-delay:11.2s; display:inline-block;}
+.bubbler mark:nth-child(16) { animation-delay:12s; display:inline-block;}
+
+/* if you need more characters than 16 do this:
+- copy the line above
+- change the nth-child 16 to 17
+- add 0.8 to the animation delay number */
+
+@keyframes bubble {
+from { color:black; }
+50% { color:hotpink; }
+to { color:black; }
+}
+
+@-webkit-keyframes bubble {
+from { color:black; }
+50% { color:hotpink; }
+to { color:black; }
+}
 
 .age {
   font-family:'kiwi';
@@ -233,18 +278,19 @@ body {
   background: linear-gradient(180deg, rgba(204, 255, 124, 1) 0%, rgba(255, 255, 255, 1) 50%);
   border: 1px solid black;
   border-radius: 5px;
-  flex: 1;
-  min-height: 360px;
- 
+  width: 100%;
+  height: 360px;
+  overflow-y: scroll;
   padding: 10px;
   box-sizing: border-box;
+  gap: 10px;
 }
-
 .main-column {
   display: flex;
   flex-direction: column;
   gap: 10px; 
   flex: 1;
+  overflow-y: scroll;
  
 }
 
@@ -264,4 +310,364 @@ body {
   height: 100%; 
   object-fit: cover;
   object-position: center;
+}
+
+
+
+.main::-webkit-scrollbar {
+  width: 16px;
+}
+
+.main::-webkit-scrollbar-corner {
+  background: #eee;
+}
+
+.main::-webkit-scrollbar-track:vertical {
+  background: linear-gradient(90deg, #e5e5e5, #f0f0f0 20%);
+}
+
+.main::-webkit-scrollbar-thumb {
+  border: 1.5px solid #888;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 1px #fff, inset 0 1px 1px #fff;
+  background-color: #eee;
+}
+
+.main::-webkit-scrollbar-thumb:vertical {
+  background: url("https://dl.dropbox.com/s/9a29qbkza3gmgl7/scroll1.png"), linear-gradient(90deg, #eee 45%, #ddd 0, #bbb);
+  background-repeat: no-repeat;
+  background-size: 65% auto, cover;
+  background-position: center;
+}
+
+.main::-webkit-scrollbar-button:vertical:end:increment,
+.main::-webkit-scrollbar-button:vertical:start:decrement {
+  display: block;
+}
+
+.main::-webkit-scrollbar-button:vertical {
+  height: 15px;
+}
+
+.main::-webkit-scrollbar-button:vertical:start:decrement {
+  background: url("https://dl.dropbox.com/s/n9ji42h9hdgdtpc/scroll3.png"), linear-gradient(90deg, #e5e5e5, #f0f0f0 20%);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% auto, cover;
+  border-radius: 0 3px 0 0;
+}
+
+.main::-webkit-scrollbar-button:vertical:start:increment,
+.main::-webkit-scrollbar-button:vertical:end:decrement {
+  display: none;
+}
+
+.main::-webkit-scrollbar-button:vertical:end:increment {
+  background: url("https://dl.dropbox.com/s/cdcco6pih7n1lae/scroll4.png"), linear-gradient(90deg, #e5e5e5, #f0f0f0 20%);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% auto, cover;
+  border-radius: 0 0 3px 0;
+}
+
+.aero-card {
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid #6bb9d8;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 95, 130, 0.16), inset 0 1px 0 #ffffff;
+  flex-shrink: 0;
+}
+
+.aero-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 8px;
+  background: linear-gradient(
+    180deg,
+    #d8ff9e 0%,
+    #9be870 49%,
+    #7ed957 51%,
+    #b7f794 100%
+  );
+  border-bottom: 1px solid #5ca842;
+  color: #133b0c;
+  font-size: 0.9em;
+  font-weight: bold;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.post-date {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid #5ca842;
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 0.85em;
+}
+
+.post-mood {
+  font-size: 0.85em;
+  color: #0d4b6e;
+}
+
+.aero-body {
+  padding: 8px 10px;
+  font-size: 0.95em;
+  line-height: 1.4;
+  color: #182a33;
+}
+
+.aero-body p {
+  margin: 0;
+}
+
+.profile-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.profile-avatar {
+  border-radius: 6px;
+  border: 1px solid #7ec8e3;
+  flex-shrink: 0;
+}
+
+:root {
+  --titlebar-gradient: linear-gradient(90deg, #2fda96, #5ef747, #e6eddd);
+  --dialog-blue: #59c1ee;
+  --dialog-accent: white;
+  --titlebar-color: white;
+  --player-image: url("imagens/edward-cullen.jpg");
+  --surface: #c0c0c0;
+  --button-highlight: #ffffff;
+  --button-face: #dfdfdf;
+  --button-shadow: #808080;
+  --light-button-shadow: #a9a9a9;
+  --window-frame: #0a0a0a;
+  --border-field: inset -1px -1px var(--button-highlight),
+    inset 1px 1px var(--button-shadow), inset -2px -2px var(--button-face),
+    inset 2px 2px var(--window-frame);
+}
+
+#musicplayer {
+  font-family: "Pixelated MS Sans Serif", Arial;
+  -webkit-font-smoothing: none;
+  font-size: 11px;
+  color: var(--window-frame);
+  border: var(--window-frame) solid 1px;
+  margin: 0;
+  box-shadow: inset -1px -1px var(--window-frame), inset 1px 1px var(--button-face), inset -2px -2px var(--button-shadow), inset 2px 2px var(--button-highlight);
+  background: var(--surface);
+  padding: 3px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#musicplayer .title-color {
+  padding: 3px 2px 3px 3px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--titlebar-gradient);
+  margin-bottom: 2px;
+  font-weight: bold;
+}
+
+#musicplayer .actual-title {
+  color: var(--titlebar-color);
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+#musicplayer .player-flex {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+#musicplayer .player-icon-holder,
+#musicplayer .player-icon {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+}
+
+#musicplayer .player-icon-holder {
+  padding: 1px;
+  background-image: linear-gradient(-45deg, var(--button-face) 50%, var(--window-frame) 50%);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: 1px solid;
+  border-color: var(--button-shadow) var(--button-highlight) var(--button-highlight) var(--button-shadow);
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+#musicplayer .player-icon {
+  background-image: var(--player-image);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+#musicplayer .player-main {
+  width: auto;
+  flex: 1;
+  min-width: 0;
+  margin-top: 0;
+}
+
+#musicplayer .track-select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border: none;
+  border-radius: 0;
+  box-sizing: border-box;
+  outline: 0;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  padding: 3px 24px 3px 4px;
+  background-image: url("https://loveberry.nekoweb.org/assets/musicplayer/button-down.svg");
+  background-position: top 2px right 2px;
+  background-repeat: no-repeat;
+  width: 100%;
+  box-shadow: var(--border-field);
+  background-color: var(--button-highlight);
+  height: 21px;
+  font-family: "Pixelated MS Sans Serif", Arial;
+  -webkit-font-smoothing: none;
+  font-size: 11px;
+  font-weight: lighter;
+}
+
+#musicplayer .track-select:focus {
+  color: var(--dialog-accent);
+  background-color: var(--dialog-blue);
+}
+
+#musicplayer .track-select:active {
+  background-image: url("https://loveberry.nekoweb.org/assets/musicplayer/button-down-active.svg");
+}
+
+#musicplayer .seeking {
+  font-weight: normal;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  margin: 6px 0;
+}
+
+#musicplayer input[type="range"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  background: transparent;
+}
+
+#musicplayer input[type="range"]:focus {
+  outline: none;
+}
+
+#musicplayer input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 21px;
+  width: 11px;
+  background: url("https://loveberry.nekoweb.org/assets/musicplayer/indicator-horizontal.svg");
+  transform: translateY(-8px);
+  box-shadow: none;
+  border: none;
+}
+
+#musicplayer input[type="range"]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 2px;
+  box-sizing: border-box;
+  background: var(--window-frame);
+  border-right: 1px solid var(--button-shadow);
+  border-bottom: 1px solid var(--button-shadow);
+  box-shadow: 1px 0 0 var(--button-highlight), 1px 1px 0 var(--button-highlight), 0 1px 0 var(--button-highlight), -1px 0 0 var(--light-button-shadow),
+    -1px -1px 0 var(--light-button-shadow), 0 -1px 0 var(--light-button-shadow), -1px 1px 0 var(--button-highlight), 1px -1px var(--light-button-shadow);
+}
+
+#musicplayer .player-buttons {
+  display: flex;
+  gap: 3px;
+  margin: 3px 0 0 0;
+}
+
+#musicplayer .player-buttons .window-button {
+  flex: 1 1 0;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  width: auto !important;
+  height: 20px;
+  padding: 2px !important;
+  background: var(--surface) !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: inset -1px -1px var(--window-frame),
+              inset 1px 1px var(--button-highlight),
+              inset -2px -2px var(--button-shadow),
+              inset 2px 2px var(--button-face) !important;
+  color: var(--window-frame) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+#musicplayer .player-buttons .window-button:active {
+  box-shadow: inset -1px -1px var(--button-highlight), inset 1px 1px var(--window-frame), inset -2px -2px var(--button-face), inset 2px 2px var(--button-shadow);
+}
+
+#musicplayer .player-buttons .window-button svg {
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+}
+
+#musicplayer .title-bar-controls {
+  display: flex;
+}
+
+#musicplayer .close,
+#musicplayer .minimize,
+#musicplayer .maximize {
+  padding: 0;
+  display: block;
+  min-width: 16px;
+  min-height: 14px;
+  background: var(--surface);
+  border: none;
+  box-shadow: inset -1px -1px var(--window-frame), inset 1px 1px var(--button-highlight), inset -2px -2px var(--button-shadow), inset 2px 2px var(--button-face);
+  background-repeat: no-repeat;
+}
+
+#musicplayer .close {
+  margin-left: 2px;
+  background-image: url("https://loveberry.nekoweb.org/assets/musicplayer/close.svg");
+  background-position: top 3px left 4px;
+}
+
+#musicplayer .minimize {
+  background-image: url("https://loveberry.nekoweb.org/assets/musicplayer/minimize.svg");
+  background-position: bottom 3px left 4px;
+}
+
+#musicplayer .maximize {
+  background-image: url("https://loveberry.nekoweb.org/assets/musicplayer/maximize.svg");
+  background-position: top 2px left 3px;
 }
