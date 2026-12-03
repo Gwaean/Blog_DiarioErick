@@ -1,3 +1,5 @@
+
+
 body {
   overflow: hidden;
   background-image: url('https://i9.glitter-graphics.org/pub/2415/2415589hlweltyfc7.gif');
@@ -9,12 +11,110 @@ body {
 }
 
 .window {
-box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #dfdfdf, inset -2px -2px #808080, inset 2px 2px #ffffff;
-background: #c0c0c0;
-color:#000;
-padding: 3px;
-position: relative;
-display: flex;
-flex-direction: column;
-width: 350px; 
+  margin: auto;
+  background: #c0c0c0;
+  color: #000;
+  padding: 3px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  max-width: 980px;
+  border: none !important;
+  border-radius: 5px !important;
+}
+.container {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 205px;
+  flex-shrink: 0;
+}
+.one {
+  background: linear-gradient(180deg, rgba(204, 255, 124, 1) 0%, rgba(255, 255, 255, 1) 50%);
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 100%;
+  min-height: 95px;
+  padding: 6px;
+  box-sizing: border-box;
+  font-size: 1.05em;
+}
+
+.oneone {
+  display: inline-block;
+  vertical-align: top;
+  margin-left: 6px;
+  margin-top: 12px;
+}
+
+.two {
+  background: white;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.twotwo {
+  background: #01f1f1;
+  width: 100%;
+  border-radius: 5px;
+  padding: 10px;
+  box-sizing: border-box;
+  box-shadow: 0 0 8px 8px white inset;
+}
+
+.hello {
+  background: white;
+  width: 100%;
+  height: 185px;
+  padding: 6px;
+  margin-top: 6px;
+  box-sizing: border-box;
+  border: 2px inset #01f1f1;
+  box-shadow: inset 13px 0 6px -10px rgb(66 66 66 / 30%), inset -13px 0 6px -10px rgb(66 66 66 / 30%), inset 0 13px 6px -10px #f0f0f0;
+  overflow-y: auto;
+  font-size: 1em;
+  line-height: 1.35em;
+}
+
+  .hello {
+    background: white;
+    width: 145px;
+    height: 195px;
+    padding: 5px;
+    margin-top: 5px;
+    margin-left: 1px;
+    margin-bottom: 5px;
+    border: 2px inset #01f1f1;
+    box-shadow: inset 13px 0 6px -10px rgb(66 66 66 / 30%), inset -13px 0 6px -10px rgb(66 66 66 / 30%), inset 0 13px 6px -10px #f0f0f0, inset 0 0 0 -10px rgb(66 66 66 / 30%);
+    overflow-y: scroll;
+    font-size: 1.125em;
+    line-height: 1.375em;
+  }
+ 
+.age {
+  font-family:'kiwi';
+    font-size: 1.375em;
+    color: white;
+    font-weight:bold;
+    filter: drop-shadow(0px 1px black) drop-shadow(0 -1px black) drop-shadow(1px 0 black) drop-shadow(-1px 0 black) drop-shadow(0px 1px #9fe11d) drop-shadow(0 -1px #9fe11d) drop-shadow(1px 0 #9fe11d) drop-shadow(-1px 0 #9fe11d);
+}
+.main {
+  background: linear-gradient(180deg, rgba(204, 255, 124, 1) 0%, rgba(255, 255, 255, 1) 50%);
+  border: 1px solid black;
+  border-radius: 5px;
+  flex: 1;
+  min-height: 360px;
+  padding: 10px;
+  box-sizing: border-box;
 }
