@@ -1,11 +1,20 @@
-
-html, body {
-  min-height: 100vh;
-  margin: 0;
-}
 body {
   overflow: hidden;
   background-image: url('https://i9.glitter-graphics.org/pub/2415/2415589hlweltyfc7.gif');
   background-repeat: repeat;
   background-attachment: fixed;
+  display: flex;
+  justify-content: center;  
+  align-items: center;
+}
+
+.window {
+box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #dfdfdf, inset -2px -2px #808080, inset 2px 2px #ffffff;
+background: #c0c0c0;
+color:#000;
+padding: 3px;
+position: relative;
+display: flex;
+flex-direction: column;
+width: 350px; 
 }
