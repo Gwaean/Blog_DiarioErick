@@ -1,3 +1,15 @@
+let now_playing = document.querySelector(".now-playing");
+let track_select = document.querySelector(".track-select");
+let playpause_btn = document.querySelector(".playpause-track");
+let seek_slider = document.querySelector(".seek_slider");
+let curr_time = document.querySelector(".current-time");
+let total_duration = document.querySelector(".total-duration");
+
+let track_index = 0;
+let isPlaying = false;
+let updateTimer;
+
+let curr_track = document.getElementById("music");
 
 
 // <![CDATA[
@@ -201,6 +213,7 @@ function createDiv(height, width) {
 dragElement(document.getElementById("window"));
 
 function dragElement(elmnt) {
+  if (!elmnt) return;
   var pos1 = 0, pos2 = 0, pos3 = 0, pos4 = 0;
   if (document.getElementById(elmnt.id + "header")) {
     // if present, the header is where you move the DIV from:
@@ -278,18 +291,6 @@ let track_list = [
   
 // THATS ALL TY :3
 
-let now_playing = document.querySelector(".now-playing");
-let track_select = document.querySelector(".track-select");
-let playpause_btn = document.querySelector(".playpause-track");
-let seek_slider = document.querySelector(".seek_slider");
-let curr_time = document.querySelector(".current-time");
-let total_duration = document.querySelector(".total-duration");
-
-let track_index = 0;
-let isPlaying = false;
-let updateTimer;
-
-let curr_track = document.getElementById("music");
 
 function populateDropdown() {
   if (!track_select) return;
